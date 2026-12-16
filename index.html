@@ -267,24 +267,7 @@ footer { text-align: center; padding: 1.5rem; color: #7f8c8d; font-size: 0.9rem;
     <h1>Format Catatan Kasus/Anekdot</h1>
     <p class="subtitle">Bimbingan Konseling SMP 56</p>
   </header>
-  <div class="info-box rule-new">
-    <p><strong>📌 Aturan Sistem — Satu Laporan PDF per Siswa + Arsip Otomatis:</strong></p>
-    <ul>
-      <li>Setiap siswa (berdasarkan NIS/NISN) hanya memiliki <strong>SATU file PDF rekap</strong> yang berisi seluruh kasusnya.</li>
-      <li><strong>NIS dan NISN:</strong> Diisi terpisah. NIS/NISN sebagai kunci unik untuk mengidentifikasi siswa.</li>
-      <li><strong>Nama Siswa & Orang Tua:</strong> Menggunakan data yang PERTAMA KALI diinput.</li>
-      <li><strong>📅 Format Tanggal:</strong> Semua tanggal di Spreadsheet menggunakan format Indonesia <strong>DD/MM/YYYY</strong>.</li>
-      <li><strong>📂 Arsip Otomatis:</strong> Saat data baru disimpan/diedit/dihapus, data lama di sheet <strong>"Catatan Kasus"</strong> otomatis dipindahkan ke sheet <strong>"Riwayat Kasus 1"</strong>. Sheet aktif hanya menampilkan <strong>1 baris data terbaru + 1 link PDF</strong> per siswa.</li>
-      <li><strong>📝 Edit Kasus Lama:</strong> Login Guru BK → masukkan <strong>NIS Siswa</strong> → pilih kasus dari list → edit data → Simpan → PDF lama → Trash, PDF baru dibuat.</li>
-      <li><strong>🗑️ Hapus Kasus Duplikat:</strong> Jika ada kasus dengan tanggal sama, sistem akan menandai (highlight kuning). Klik tombol <strong>"🗑️ Hapus"</strong> untuk menghapus salah satu kasus — PDF baru otomatis dibuat hanya dengan kasus tersisa.</li>
-      <li><strong>Baris:</strong> Gunakan tombol <strong>(+)</strong> untuk menambah baris, <strong>(-)</strong> untuk menghapus baris terakhir, dan <strong>🔄</strong> untuk mereset semua isian tabel.</li>
-      <li><strong>Kelas:</strong> Pilih kelas siswa dari menu dropdown (IX-C).</li>
-      <li><strong>💾 Simpan ke Spreadsheet:</strong> Data akan terakumulasi di Riwayat Kasus. Reset tabel TIDAK menghapus data di Spreadsheet.</li>
-      <li><strong>🔑 Password Guru BK:</strong> Bisa diedit langsung di Spreadsheet → sheet <strong>"Pengaturan"</strong> → baris <strong>"passwordGuruBK"</strong> → edit kolom B.</li>
-      <li><strong>🖼️ Logo:</strong> Upload logo sekali via panel Guru BK → logo tersimpan permanen di Spreadsheet & otomatis dipakai setiap generate PDF.</li>
-      <li><strong>🏠 Tombol Kembali:</strong> Gunakan tombol <strong>"🏠 Kembali"</strong> di toolbar untuk kembali ke halaman induk.</li>
-    </ul>
-  </div>
+  
   <div class="toolbar">
     <button class="home-button" title="Kembali ke Halaman Induk" onclick="goBackHome()">🏠 Kembali</button>
     <button class="add-row-button" title="Tambah Baris Data" onclick="addRow()">+</button>
